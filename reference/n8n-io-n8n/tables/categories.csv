@@ -1,0 +1,14 @@
+category,comments,by_people,by_ai,ai_share_pct
+Correctness and Logic Bugs,308,30,278,90.3
+Flawed Test Logic,111,2,109,98.2
+Missing Test Coverage,67,2,65,97.0
+API Design and Contracts,42,8,34,81.0
+Architecture and Design,42,20,22,52.4
+Docs and Comments,42,7,35,83.3
+Security,37,1,36,97.3
+"Build, Config, and Dependencies",36,0,36,100.0
+UI and UX,33,3,30,90.9
+Code Quality and Style,17,12,5,29.4
+Test Design and Maintainability,9,4,5,55.6
+Test Environment and State,8,1,7,87.5
+Unclear,5,5,0,0.0

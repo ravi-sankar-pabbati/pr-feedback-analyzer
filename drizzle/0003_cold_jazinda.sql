@@ -1,0 +1,1 @@
+ALTER TABLE `comment_analysis` ADD `substantive_override` integer;

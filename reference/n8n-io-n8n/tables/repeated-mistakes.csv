@@ -1,0 +1,11 @@
+title,category,comments,prs,by_people,by_ai
+Ineffective or incorrect test mocking,Flawed Test Logic,19,15,1,18
+Test logic does not effectively detect regressions,Flawed Test Logic,16,15,1,15
+Concurrency and state management bugs in job processing,Correctness and Logic Bugs,15,5,4,11
+Credential persistence not disabled in GitHub Actions,Security,12,4,0,12
+CSS errors causing UI layout and styling bugs,UI and UX,11,6,0,11
+Incorrect or incomplete Oxlint configuration,"Build, Config, and Dependencies",10,8,0,10
+Incorrect handling of distributed system leases,Correctness and Logic Bugs,10,5,0,10
+Code lacks clarity and readability,Code Quality and Style,10,5,9,1
+Documentation is not updated with code changes,Docs and Comments,7,5,3,4
+New code paths and edge cases lack test coverage,Missing Test Coverage,7,3,0,7
